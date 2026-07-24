@@ -1,128 +1,17 @@
-// Created by add_section_from_catalog (FeaturesMediaCards).
+// Created by add_section_from_catalog (ProductMediaCards).
 
 import React from 'react';
-import FeaturesMediaCards from '@/components/sections/features/FeaturesMediaCards';
-import TextAnimation from '@/components/ui/TextAnimation';
-import ScrollReveal from '@/components/ui/ScrollReveal';
-import Tag from '@/components/ui/Tag';
-
-const services = [
-  {
-    title: "Recruitment",
-    description: "Source and hire top talent tailored to your specific business requirements.",
-    className: "md:col-span-2 md:row-span-2"
-  },
-  {
-    title: "Business Setup",
-    description: "Streamlined company formation and registration processes for a smooth start.",
-    className: "md:col-span-1 md:row-span-1"
-  },
-  {
-    title: "Corporate Services",
-    description: "Comprehensive corporate governance and administrative support.",
-    className: "md:col-span-1 md:row-span-1"
-  },
-  {
-    title: "Employment Visa",
-    description: "Efficient processing of work permits and employment visas for your staff.",
-    className: "md:col-span-2 md:row-span-1"
-  },
-  {
-    title: "Golden Visa",
-    description: "Expert guidance on securing long-term residency through the Golden Visa program.",
-    className: "md:col-span-1 md:row-span-1"
-  },
-  {
-    title: "Open Your Bank Account",
-    description: "Hassle-free assistance in opening corporate and personal bank accounts.",
-    className: "md:col-span-1 md:row-span-1"
-  },
-  {
-    title: "Accounting Services",
-    description: "Professional bookkeeping, financial reporting, and tax compliance services.",
-    className: "md:col-span-2 md:row-span-2"
-  },
-  {
-    title: "Health Insurance",
-    description: "Tailored medical insurance plans for individuals, families, and corporate teams.",
-    className: "md:col-span-1 md:row-span-1"
-  },
-  {
-    title: "Translation Services",
-    description: "Accurate and certified translation services for legal and corporate documents.",
-    className: "md:col-span-1 md:row-span-1"
-  },
-  {
-    title: "Property Valuation",
-    description: "Accurate and reliable property valuation services for commercial and residential real estate.",
-    className: "md:col-span-2 md:row-span-1"
-  },
-  {
-    title: "Authority Approval",
-    description: "Efficient handling of all necessary government and regulatory authority approvals.",
-    className: "md:col-span-1 md:row-span-1"
-  },
-  {
-    title: "Notary Services",
-    description: "Professional notarization of legal documents and contracts.",
-    className: "md:col-span-1 md:row-span-1"
-  },
-  {
-    title: "Attestation Services",
-    description: "Secure and fast document attestation and legalization services.",
-    className: "md:col-span-2 md:row-span-1"
-  },
-  {
-    title: "Real Estate Consultancy",
-    description: "Expert advice and strategic guidance for your real estate investments.",
-    className: "md:col-span-1 md:row-span-1"
-  },
-  {
-    title: "Family Visa",
-    description: "Dedicated support for sponsoring and securing visas for your family members.",
-    className: "md:col-span-1 md:row-span-1"
-  }
-];
+import ProductMediaCards from '@/components/sections/product/ProductMediaCards';
 
 export default function ServicesSection(): React.JSX.Element {
   return (
-    <div data-webild-section="services" data-section="services" id="services" className="bg-background">
-      <div className="w-content-width mx-auto">
-        <div className="flex flex-col items-center text-center">
-          <ScrollReveal variant="fade-blur">
-            <Tag text="Our Services" className="mb-4" />
-          </ScrollReveal>
-          <TextAnimation 
-            text="Our Comprehensive Services" 
-            variant="fade-blur" 
-            tag="h2" 
-            className="text-4xl md:text-5xl font-bold text-foreground mb-6" 
-            gradientText={false} 
-          />
-          <ScrollReveal variant="fade-blur" delay={0.2}>
-            <p className="text-lg text-accent max-w-content-width mx-auto">
-              We provide end-to-end solutions to support your business and personal needs with professionalism and expertise.
-            </p>
-          </ScrollReveal>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-4 auto-rows-[180px]">
-          {services.map((service, index) => (
-            <ScrollReveal 
-              key={index} 
-              variant="fade-blur"
-              delay={index * 0.05} 
-              className={`card p-6 flex flex-col justify-end relative overflow-hidden group hover:scale-[1.02] transition-transform duration-300 ${service.className ||''}`}
-            >
-              <div className="absolute inset-0 bg-foreground/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-              <div className="relative z-10">
-                <h3 className="text-xl font-semibold text-foreground mb-2">{service.title}</h3>
-                <p className="text-sm text-accent">{service.description}</p>
-              </div>
-            </ScrollReveal>
-          ))}
-        </div>
-      </div>
+    <div data-webild-section="services" data-section="services" id="services">
+      <ProductMediaCards
+        products={[{"imageSrc":"https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&q=80&w=800","name":"Recruitment","price":"Source and hire top talent tailored to your specific business requirements."},{"imageSrc":"https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800","name":"Business Setup","price":"Streamlined company formation and registration processes for a smooth start."},{"price":"Comprehensive corporate governance and administrative support.","name":"Corporate Services","imageSrc":"https://images.unsplash.com/photo-1556761175-5973dc0f32d7?auto=format&fit=crop&q=80&w=800"},{"name":"Employment Visa","price":"Efficient processing of work permits and employment visas for your staff.","imageSrc":"https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=80&w=800"},{"name":"Golden Visa","price":"Expert guidance on securing long-term residency through the Golden Visa program.","imageSrc":"https://images.unsplash.com/photo-1569098644584-210bcd375b59?auto=format&fit=crop&q=80&w=800"},{"imageSrc":"https://images.unsplash.com/photo-1501167783352-05ce7306abf6?auto=format&fit=crop&q=80&w=800","name":"Open Your Bank Account","price":"Hassle-free assistance in opening corporate and personal bank accounts."},{"name":"Accounting Services","price":"Professional bookkeeping, financial reporting, and tax compliance services.","imageSrc":"https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&q=80&w=800"},{"imageSrc":"https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&q=80&w=800","name":"Health Insurance","price":"Tailored medical insurance plans for individuals, families, and corporate teams."},{"imageSrc":"https://images.unsplash.com/photo-1455390582262-044cdead2708?auto=format&fit=crop&q=80&w=800","price":"Accurate and certified translation services for legal and corporate documents.","name":"Translation Services"},{"price":"Accurate and reliable property valuation services for commercial and residential real estate.","name":"Property Valuation","imageSrc":"https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=800"},{"imageSrc":"https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=800","price":"Efficient handling of all necessary government and regulatory authority approvals.","name":"Authority Approval"},{"imageSrc":"https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&q=80&w=800","price":"Professional notarization of legal documents and contracts.","name":"Notary Services"},{"imageSrc":"https://images.unsplash.com/photo-1618044733300-9472054094ee?auto=format&fit=crop&q=80&w=800","price":"Secure and fast document attestation and legalization services.","name":"Attestation Services"},{"name":"Real Estate Consultancy","price":"Expert advice and strategic guidance for your real estate investments.","imageSrc":"https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?auto=format&fit=crop&q=80&w=800"},{"imageSrc":"https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&q=80&w=800","price":"Dedicated support for sponsoring and securing visas for your family members.","name":"Family Visa"}]}
+        title="Our Comprehensive Services"
+        description="We provide end-to-end solutions to support your business and personal needs with professionalism and expertise."
+        tag="Our Services"
+      />
     </div>
   );
 }
