@@ -26,7 +26,31 @@ export default function HomePage(): React.JSX.Element {
           We provide end-to-end solutions to support your business and personal needs with professionalism and expertise.
         </p>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {[
+          { title: 'Recruitment', desc: 'Source and hire top talent tailored to your specific business requirements.' },
+          { title: 'Business Setup', desc: 'Streamlined company formation and registration processes for a smooth start.' },
+          { title: 'Corporate Services', desc: 'Comprehensive corporate solutions to support and grow your enterprise.' },
+          { title: 'Employment Visa', desc: 'Efficient processing of employment visas for your workforce.' },
+          { title: 'Golden Visa', desc: 'Expert guidance and processing for UAE Golden Visa applications.' },
+          { title: 'Open Your Bank Account', desc: 'Hassle-free assistance with corporate and personal bank account opening.' },
+          { title: 'Accounting Services', desc: 'Professional bookkeeping, accounting, and financial reporting solutions.' },
+          { title: 'Health Insurance', desc: 'Tailored health insurance plans for individuals, families, and corporate teams.' },
+          { title: 'Translation Services', desc: 'Accurate and certified legal translation services for all your documents.' },
+          { title: 'Family Visa', desc: 'Smooth and reliable processing for family sponsorship and visas.' },
+          { title: 'Property Valuation', desc: 'Certified property valuation services for accurate market assessments.' },
+          { title: 'Authority Approval', desc: 'Assistance with securing all necessary government and authority approvals.' },
+          { title: 'Notary Services', desc: 'Quick and reliable public notary services for your legal documents.' },
+          { title: 'Attestation Services', desc: 'Fast document attestation from relevant ministries and authorities.' },
+          { title: 'Real Estate Consultancy', desc: 'Expert advice and consultancy for property investment and management.' }
+        ].map((service, index) => (
+          <div key={index} className="card p-8 flex flex-col items-start text-left border-t-4 border-accent hover:-translate-y-1 transition-transform duration-300">
+            <h3 className="text-xl font-bold text-foreground mb-3">{service.title}</h3>
+            <p className="text-foreground/70 leading-relaxed">{service.desc}</p>
+          </div>
+        ))}
+      </div>
+      <div className="hidden">
         {[
           { title: 'Recruitment', desc: 'Source and hire top talent tailored to your specific business requirements.' },
           { title: 'Business Setup', desc: 'Streamlined company formation and registration processes for a smooth start.' },
@@ -73,24 +97,11 @@ export default function HomePage(): React.JSX.Element {
           { title: 'Health Insurance', desc: 'Tailored medical insurance plans for individuals and corporate teams.' },
           { title: 'Translation Services', desc: 'Accurate and certified legal translation for all official documents.' },
           { title: 'Family Visa', desc: 'Smooth processing of residency visas for your spouse and dependents.' },
-          { title: '', desc: 'Accurate and certified property valuation for real estate assets.' },
+          { title: 'Property Valuation', desc: 'Accurate and certified property valuation for real estate assets.' },
           { title: 'Authority Approval', desc: 'Securing necessary permits and NOCs from government authorities.' },
-          { title: ' ', desc: 'Reliable notarization and legal authentication of your documents.' },
-          { title: '', desc: 'Fast and secure document attestation from relevant ministries.' },
-          { title: '', desc: 'Expert advice on buying, selling, and managing real estate investments.' },
-          { title: 'Corporate Services', desc: 'Comprehensive administrative and corporate support for your organization.' },
-          { title: 'Employment Visa', desc: 'Efficient processing of work permits and employment visas for your staff.' },
-          { title: 'Golden Visa', desc: 'Expert guidance through the Golden Visa application and residency process.' },
-          { title: 'Bank Account Opening', desc: 'Hassle-free assistance in setting up corporate and personal bank accounts.' },
-          { title: 'Accounting Services', desc: 'Accurate bookkeeping, financial reporting, and tax compliance solutions.' },
-          { title: 'Health Insurance', desc: 'Tailored medical insurance plans to protect you and your employees.' },
-          { title: 'Translation Services', desc: 'Certified legal and corporate document translation by certified experts.' },
-          { title: 'Family Visa', desc: 'Dedicated support for sponsoring and securing visas for your family members.' },
-          { title: '', desc: 'Accurate and certified real estate valuation for commercial and residential properties.' },
-          { title: 'Authority Approval', desc: 'Navigating government regulations to secure necessary business approvals.' },
-          { title: ' ', desc: 'Reliable notarization and legal authentication of your important documents.' },
-          { title: '', desc: 'Fast and secure document attestation and legalization for official use.' },
-          { title: '', desc: '' }
+          { title: 'Notary Services', desc: 'Reliable notarization and legal authentication of your documents.' },
+          { title: 'Attestation Services', desc: 'Fast and secure document attestation from relevant ministries.' },
+          { title: 'Real Estate Consultancy', desc: 'Expert advice on buying, selling, and managing real estate investments.' }
         ].map((service, index) => (
           <div key={index} className="card p-8 rounded-2xl border border-foreground/10 hover:border-accent transition-colors">
             <h3 className="text-xl font-semibold text-foreground mb-3">{service.title}</h3>
