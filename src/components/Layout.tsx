@@ -1,4 +1,4 @@
-import FooterBrand from '@/components/sections/footer/FooterBrand';
+import FooterSimpleMedia from '@/components/sections/footer/FooterSimpleMedia';
 import NavbarFloating from '@/components/ui/NavbarFloating';
 import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 import SiteBackgroundSlot from "@/components/ui/SiteBackgroundSlot";
@@ -53,39 +53,25 @@ export default function Layout() {
         <Outlet />
       </main>
       <SectionErrorBoundary name="footer">
-        <FooterBrand
-      brand="VIP Tracking"
-      columns={[
-        {
-          items: [
+        <FooterSimpleMedia
+          brand="VIP Tracking"
+          imageSrc="https://picsum.photos/seed/898338967/1200/800"
+          columns={[
             {
-              label: "Services",
-              href: "#services",
+              title: "Company",
+              items: [
+                { label: "Services", href: "#services" },
+                { label: "Why Us", href: "#why-us" },
+                { label: "Contact", href: "#contact" },
+              ],
             },
-            {
-              label: "Why Us",
-              href: "#why-us",
-            },
-            {
-              label: "Contact",
-              href: "#contact",
-            },
-          ],
-        },
-        {
-          items: [
-            {
-              label: "Privacy Policy",
-              href: "#",
-            },
-            {
-              label: "Terms of Service",
-              href: "#",
-            },
-          ],
-        },
-      ]}
-    />
+          ]}
+          copyright="© 2024 VIP Tracking. All rights reserved."
+          links={[
+            { label: "Privacy Policy", href: "#" },
+            { label: "Terms of Service", href: "#" },
+          ]}
+        />
       </SectionErrorBoundary>
     </StyleProvider>
   );
