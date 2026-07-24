@@ -13,7 +13,7 @@ export default function ContactSection(): React.JSX.Element {
         title="Get in Touch"
         description="Get a complimentary consultation today and focus on what matters most."
         buttonText="Book Consultation"
-        imageSrc="https://picsum.photos/seed/1500996022/1200/800"
+        imageSrc="https://storage.googleapis.com/webild/users/user_3FrkobVG3pm97GBHxyqXnFNGVkS/uploaded-1784914299536-6o1le3a4.png"
       />
     </div>
   );
