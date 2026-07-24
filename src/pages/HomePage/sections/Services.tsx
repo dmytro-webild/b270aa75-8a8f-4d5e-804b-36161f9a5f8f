@@ -86,10 +86,10 @@ const services = [
 
 export default function ServicesSection(): React.JSX.Element {
   return (
-    <div data-webild-section="services" data-section="services" id="services" className="py-24 bg-background">
+    <div data-webild-section="services" data-section="services" id="services" className="bg-background">
       <div className="w-content-width mx-auto">
-        <div className="flex flex-col items-center text-center mb-16">
-          <ScrollReveal>
+        <div className="flex flex-col items-center text-center">
+          <ScrollReveal variant="fade-blur">
             <Tag text="Our Services" className="mb-4" />
           </ScrollReveal>
           <TextAnimation 
@@ -99,8 +99,8 @@ export default function ServicesSection(): React.JSX.Element {
             className="text-4xl md:text-5xl font-bold text-foreground mb-6" 
             gradientText={false} 
           />
-          <ScrollReveal delay={0.2}>
-            <p className="text-lg text-accent max-w-2xl mx-auto">
+          <ScrollReveal variant="fade-blur" delay={0.2}>
+            <p className="text-lg text-accent max-w-content-width mx-auto">
               We provide end-to-end solutions to support your business and personal needs with professionalism and expertise.
             </p>
           </ScrollReveal>
@@ -110,8 +110,9 @@ export default function ServicesSection(): React.JSX.Element {
           {services.map((service, index) => (
             <ScrollReveal 
               key={index} 
+              variant="fade-blur"
               delay={index * 0.05} 
-              className={`card p-6 flex flex-col justify-end relative overflow-hidden group hover:scale-[1.02] transition-transform duration-300 ${service.className || ''}`}
+              className={`card p-6 flex flex-col justify-end relative overflow-hidden group hover:scale-[1.02] transition-transform duration-300 ${service.className ||''}`}
             >
               <div className="absolute inset-0 bg-foreground/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
               <div className="relative z-10">
