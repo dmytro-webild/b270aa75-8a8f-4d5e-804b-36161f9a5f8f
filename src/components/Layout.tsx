@@ -65,9 +65,12 @@ export default function Layout() {
                 { label: "Contact", href: "#contact" },
               ],
             },
-          ]}
-          socialLinks={[
-            { icon: "instagram", href: "https://www.instagram.com/viptracking_/" }
+            {
+              title: "Social",
+              items: [
+                { label: "Instagram", href: "https://www.instagram.com/viptracking_/" },
+              ],
+            },
           ]}
           copyright="© 2024 VIP Tracking. All rights reserved."
           links={[
